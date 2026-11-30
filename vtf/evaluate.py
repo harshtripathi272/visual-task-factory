@@ -30,14 +30,29 @@ def score(task, raw):
         p = m.group(1) if m else p
     return "correct" if p == gold else "wrong"
 
-def run(dataset, model, limit=None):
-    tasks = [json.loads(l) for l in open(os.path.join(dataset, "tasks.jsonl"))][:limit]
+def run(dataset, model, limit=None, offset=0, rows_path=None, stride=1):
+    tasks = [json.loads(l) for l in open(os.path.join(dataset, "tasks.jsonl"))][::stride]
+    done = set()
+    fh = None
+    if rows_path:
+        if os.path.exists(rows_path):
+            done = {json.loads(l)["task_id"] for l in open(rows_path) if l.strip()}
+        fh = open(rows_path, "a")
     rows = []
     for t in tasks:
+        if t["task_id"] in done:
+            continue
+        if limit is not None and len(rows) >= limit:
+            break
         try: raw = model.ask(t, os.path.join(dataset, t["image"]))
         except Exception as e: raw = ""; print("error", t["task_id"], e, file=sys.stderr)
-        rows.append({"task_id": t["task_id"], "type": t["task_type"], "kind": t["kind"], "difficulty": t["difficulty"],
-                     "raw": raw, "result": score(t, raw) if raw else "unparseable"})
+        row = {"task_id": t["task_id"], "type": t["task_type"], "kind": t["kind"], "difficulty": t["difficulty"],
+               "raw": raw, "result": score(t, raw) if raw else "unparseable"}
+        rows.append(row)
+        if fh:
+            fh.write(json.dumps(row) + "\n"); fh.flush()
+    if fh:
+        fh.close()
     return rows
 
 def summarize(rows):
@@ -55,14 +70,23 @@ if __name__ == "__main__":
     ap.add_argument("--dataset", default="dataset")
     ap.add_argument("--model", required=True, help="mock-random | mock-oracle | <openai-compatible model id>")
     ap.add_argument("--limit", type=int)
+    ap.add_argument("--offset", type=int, default=0)
+    ap.add_argument("--stride", type=int, default=1, help="evaluate every Nth task (2 = stratified half-dataset)")
     ap.add_argument("--out", default="results")
     a = ap.parse_args()
+    os.makedirs(a.out, exist_ok=True)
+    safe = a.model.replace("/", "_")
+    rows_path = os.path.join(a.out, f"rows-{safe}.jsonl") if a.model.startswith(("nvidia/", "google/", "meta/", "mistralai/")) or "/" in a.model else None
     if a.model == "mock-random": m = Random()
     elif a.model == "mock-oracle":
         m = Oracle({t["task_id"]: t["answer"] for t in map(json.loads, open(os.path.join(a.dataset, "tasks.jsonl")))})
     else: m = OpenAICompat(a.model)
-    rows = run(a.dataset, m, a.limit)
-    os.makedirs(a.out, exist_ok=True)
+    rows = run(a.dataset, m, a.limit, a.offset, rows_path, a.stride)
+    if rows_path and os.path.exists(rows_path):
+        rows = [json.loads(l) for l in open(rows_path) if l.strip()]
+        if a.stride > 1:
+            allowed = {json.loads(l)["task_id"] for l in list(open(os.path.join(a.dataset, "tasks.jsonl")))[::a.stride]}
+            rows = [r for r in rows if r["task_id"] in allowed]
     summ = summarize(rows)
-    json.dump({"model": m.name, "summary": summ, "rows": rows}, open(os.path.join(a.out, f"{m.name.replace('/', '_')}.json"), "w"), indent=1)
+    json.dump({"model": m.name, "summary": summ, "rows": rows}, open(os.path.join(a.out, f"{safe}.json"), "w"), indent=1)
     print(json.dumps(summ, indent=2))
