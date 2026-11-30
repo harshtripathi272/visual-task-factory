@@ -1,0 +1,3062 @@
+{
+ "model": "mock-oracle",
+ "summary": {
+  "overall": 1.0,
+  "n": 360,
+  "by_type": {
+   "bar_chart": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "clock": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "counting": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "pie_chart": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "spatial": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "table": {
+    "acc": 1.0,
+    "n": 60
+   }
+  },
+  "by_difficulty": {
+   "easy": {
+    "acc": 1.0,
+    "n": 120
+   },
+   "hard": {
+    "acc": 1.0,
+    "n": 120
+   },
+   "medium": {
+    "acc": 1.0,
+    "n": 120
+   }
+  },
+  "by_kind": {
+   "bottommost": {
+    "acc": 1.0,
+    "n": 9
+   },
+   "cell_diff": {
+    "acc": 1.0,
+    "n": 9
+   },
+   "closest_center": {
+    "acc": 1.0,
+    "n": 5
+   },
+   "col_max_row": {
+    "acc": 1.0,
+    "n": 11
+   },
+   "col_total": {
+    "acc": 1.0,
+    "n": 7
+   },
+   "combined_half": {
+    "acc": 1.0,
+    "n": 6
+   },
+   "compare": {
+    "acc": 1.0,
+    "n": 12
+   },
+   "count_above": {
+    "acc": 1.0,
+    "n": 17
+   },
+   "count_color": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "count_color_shape": {
+    "acc": 1.0,
+    "n": 11
+   },
+   "count_not_shape": {
+    "acc": 1.0,
+    "n": 14
+   },
+   "count_shape": {
+    "acc": 1.0,
+    "n": 14
+   },
+   "difference": {
+    "acc": 1.0,
+    "n": 6
+   },
+   "kth": {
+    "acc": 1.0,
+    "n": 8
+   },
+   "larger_of": {
+    "acc": 1.0,
+    "n": 11
+   },
+   "largest": {
+    "acc": 1.0,
+    "n": 7
+   },
+   "leftmost": {
+    "acc": 1.0,
+    "n": 12
+   },
+   "lookup": {
+    "acc": 1.0,
+    "n": 13
+   },
+   "most_common_color": {
+    "acc": 1.0,
+    "n": 11
+   },
+   "nearest_to": {
+    "acc": 1.0,
+    "n": 5
+   },
+   "read_time": {
+    "acc": 1.0,
+    "n": 60
+   },
+   "relation": {
+    "acc": 1.0,
+    "n": 12
+   },
+   "rightmost": {
+    "acc": 1.0,
+    "n": 11
+   },
+   "row_sum": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "second_largest": {
+    "acc": 1.0,
+    "n": 12
+   },
+   "shortest": {
+    "acc": 1.0,
+    "n": 4
+   },
+   "smallest": {
+    "acc": 1.0,
+    "n": 12
+   },
+   "sum": {
+    "acc": 1.0,
+    "n": 9
+   },
+   "tallest": {
+    "acc": 1.0,
+    "n": 7
+   },
+   "topmost": {
+    "acc": 1.0,
+    "n": 6
+   },
+   "value": {
+    "acc": 1.0,
+    "n": 7
+   },
+   "value_by_color": {
+    "acc": 1.0,
+    "n": 12
+   }
+  },
+  "outcomes": {
+   "correct": 360
+  }
+ },
+ "rows": [
+  {
+   "task_id": "bar-easy-1",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "easy",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-2",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "easy",
+   "raw": "86",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-3",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "easy",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-4",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "easy",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-5",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "easy",
+   "raw": "69",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-6",
+   "type": "bar_chart",
+   "kind": "shortest",
+   "difficulty": "easy",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-7",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "easy",
+   "raw": "1",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-8",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "easy",
+   "raw": "B",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-9",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "easy",
+   "raw": "B",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-10",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-11",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "easy",
+   "raw": "39",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-12",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "easy",
+   "raw": "29",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-13",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "easy",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-14",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "easy",
+   "raw": "11",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-15",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "easy",
+   "raw": "C",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-16",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "easy",
+   "raw": "37",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-17",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "easy",
+   "raw": "105",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-18",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "easy",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-19",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-easy-20",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "easy",
+   "raw": "140",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-1",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "medium",
+   "raw": "168",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-2",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "92",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-3",
+   "type": "bar_chart",
+   "kind": "shortest",
+   "difficulty": "medium",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-4",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "98",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-5",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "medium",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-6",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "medium",
+   "raw": "59",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-7",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "95",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-8",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "medium",
+   "raw": "59",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-9",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "medium",
+   "raw": "-21",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-10",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "medium",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-11",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "medium",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-12",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "80",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-13",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-14",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "59",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-15",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "medium",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-16",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "medium",
+   "raw": "63",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-17",
+   "type": "bar_chart",
+   "kind": "tallest",
+   "difficulty": "medium",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-18",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "medium",
+   "raw": "E",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-19",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "23",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-medium-20",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "medium",
+   "raw": "79",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-1",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "hard",
+   "raw": "172",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-2",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "hard",
+   "raw": "70",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-3",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "hard",
+   "raw": "88",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-4",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "hard",
+   "raw": "98",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-5",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "hard",
+   "raw": "83",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-6",
+   "type": "bar_chart",
+   "kind": "shortest",
+   "difficulty": "hard",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-7",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-8",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "hard",
+   "raw": "94",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-9",
+   "type": "bar_chart",
+   "kind": "shortest",
+   "difficulty": "hard",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-10",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "hard",
+   "raw": "E",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-11",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "hard",
+   "raw": "-22",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-12",
+   "type": "bar_chart",
+   "kind": "value_by_color",
+   "difficulty": "hard",
+   "raw": "21",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-13",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-14",
+   "type": "bar_chart",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-15",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "hard",
+   "raw": "119",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-16",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "hard",
+   "raw": "39",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-17",
+   "type": "bar_chart",
+   "kind": "difference",
+   "difficulty": "hard",
+   "raw": "64",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-18",
+   "type": "bar_chart",
+   "kind": "value",
+   "difficulty": "hard",
+   "raw": "19",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-19",
+   "type": "bar_chart",
+   "kind": "kth",
+   "difficulty": "hard",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "bar-hard-20",
+   "type": "bar_chart",
+   "kind": "sum",
+   "difficulty": "hard",
+   "raw": "96",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-1",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-2",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "easy",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-3",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-4",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-5",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-6",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-7",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "easy",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-8",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-9",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "easy",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-10",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "easy",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-11",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-12",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-13",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-14",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-15",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "easy",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-16",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "easy",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-17",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "easy",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-18",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "easy",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-19",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "easy",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-easy-20",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-1",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-2",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "medium",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-3",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "medium",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-4",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "medium",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-5",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-6",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "medium",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-7",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "medium",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-8",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-9",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "medium",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-10",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "medium",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-11",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-12",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-13",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-14",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-15",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-16",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "medium",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-17",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "medium",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-18",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-19",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-medium-20",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "medium",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-1",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-2",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-3",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "hard",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-4",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-5",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "hard",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-6",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "hard",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-7",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-8",
+   "type": "pie_chart",
+   "kind": "combined_half",
+   "difficulty": "hard",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-9",
+   "type": "pie_chart",
+   "kind": "compare",
+   "difficulty": "hard",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-10",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-11",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-12",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-13",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-14",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "hard",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-15",
+   "type": "pie_chart",
+   "kind": "largest",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-16",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-17",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "hard",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-18",
+   "type": "pie_chart",
+   "kind": "smallest",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-19",
+   "type": "pie_chart",
+   "kind": "larger_of",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "pie-hard-20",
+   "type": "pie_chart",
+   "kind": "second_largest",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-1",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "easy",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-2",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "easy",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-3",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "easy",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-4",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-5",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "1",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-6",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-8",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-9",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "easy",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-10",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-11",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-12",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "easy",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-13",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "easy",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-14",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "easy",
+   "raw": "1",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-15",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "easy",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-16",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "easy",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-17",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "easy",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-18",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-19",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-20",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "easy",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-easy-21",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "easy",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-1",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "medium",
+   "raw": "8",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-2",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "medium",
+   "raw": "8",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-3",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "medium",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-4",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "medium",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-5",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "medium",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-6",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "medium",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-7",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-8",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-9",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "medium",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-10",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-11",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "medium",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-12",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-13",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "medium",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-14",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-15",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "medium",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-16",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "3",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-17",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "medium",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-18",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "medium",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-19",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "medium",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-medium-20",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "medium",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-1",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "hard",
+   "raw": "9",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-2",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "hard",
+   "raw": "13",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-3",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "hard",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-4",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "hard",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-5",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "hard",
+   "raw": "16",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-6",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "hard",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-7",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "hard",
+   "raw": "4",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-8",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "hard",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-9",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "hard",
+   "raw": "8",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-10",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "hard",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-11",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "hard",
+   "raw": "12",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-12",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "hard",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-13",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "hard",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-14",
+   "type": "counting",
+   "kind": "count_color_shape",
+   "difficulty": "hard",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-15",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-16",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "hard",
+   "raw": "14",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-17",
+   "type": "counting",
+   "kind": "most_common_color",
+   "difficulty": "hard",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-18",
+   "type": "counting",
+   "kind": "count_color",
+   "difficulty": "hard",
+   "raw": "2",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-19",
+   "type": "counting",
+   "kind": "count_not_shape",
+   "difficulty": "hard",
+   "raw": "11",
+   "result": "correct"
+  },
+  {
+   "task_id": "counting-hard-20",
+   "type": "counting",
+   "kind": "count_shape",
+   "difficulty": "hard",
+   "raw": "5",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-1",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-2",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-3",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-5",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-6",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "easy",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-7",
+   "type": "spatial",
+   "kind": "closest_center",
+   "difficulty": "easy",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-8",
+   "type": "spatial",
+   "kind": "nearest_to",
+   "difficulty": "easy",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-9",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-10",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "easy",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-11",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "easy",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-12",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "easy",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-13",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "easy",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-14",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-15",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-16",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-17",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "easy",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-18",
+   "type": "spatial",
+   "kind": "closest_center",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-19",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "easy",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-20",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "easy",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-easy-21",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "easy",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-1",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-2",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-3",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-4",
+   "type": "spatial",
+   "kind": "nearest_to",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-5",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-6",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "medium",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-7",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-8",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-9",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-10",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-11",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-12",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "medium",
+   "raw": "yellow",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-13",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "medium",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-14",
+   "type": "spatial",
+   "kind": "closest_center",
+   "difficulty": "medium",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-15",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-16",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-17",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "medium",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-18",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "medium",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-19",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "medium",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-medium-20",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "medium",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-1",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "hard",
+   "raw": "yes",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-3",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "hard",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-4",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-6",
+   "type": "spatial",
+   "kind": "closest_center",
+   "difficulty": "hard",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-8",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "hard",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-9",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "hard",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-10",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "hard",
+   "raw": "orange",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-11",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "hard",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-12",
+   "type": "spatial",
+   "kind": "rightmost",
+   "difficulty": "hard",
+   "raw": "blue",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-13",
+   "type": "spatial",
+   "kind": "bottommost",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-14",
+   "type": "spatial",
+   "kind": "closest_center",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-15",
+   "type": "spatial",
+   "kind": "nearest_to",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-16",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "hard",
+   "raw": "purple",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-17",
+   "type": "spatial",
+   "kind": "leftmost",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-18",
+   "type": "spatial",
+   "kind": "nearest_to",
+   "difficulty": "hard",
+   "raw": "pink",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-21",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "hard",
+   "raw": "green",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-22",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "hard",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-23",
+   "type": "spatial",
+   "kind": "nearest_to",
+   "difficulty": "hard",
+   "raw": "red",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-24",
+   "type": "spatial",
+   "kind": "topmost",
+   "difficulty": "hard",
+   "raw": "teal",
+   "result": "correct"
+  },
+  {
+   "task_id": "spatial-hard-25",
+   "type": "spatial",
+   "kind": "relation",
+   "difficulty": "hard",
+   "raw": "no",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-1",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "98",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-2",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "easy",
+   "raw": "24",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-3",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "easy",
+   "raw": "210",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-4",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "easy",
+   "raw": "179",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-5",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "easy",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-6",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "23",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-7",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "easy",
+   "raw": "0",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-8",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "30",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-9",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "76",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-10",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "easy",
+   "raw": "-38",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-11",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "30",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-12",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "35",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-13",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "easy",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-14",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "42",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-15",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "easy",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-16",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "easy",
+   "raw": "86",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-17",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "easy",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-18",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "easy",
+   "raw": "166",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-19",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "easy",
+   "raw": "207",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-easy-20",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "easy",
+   "raw": "C",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-1",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "medium",
+   "raw": "226",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-2",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "medium",
+   "raw": "30",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-3",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "medium",
+   "raw": "69",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-4",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "medium",
+   "raw": "372",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-5",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "10",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-6",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "medium",
+   "raw": "270",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-7",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "7",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-8",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "medium",
+   "raw": "B",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-9",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "11",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-10",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "medium",
+   "raw": "C",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-11",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "medium",
+   "raw": "E",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-12",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "medium",
+   "raw": "165",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-13",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "6",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-14",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "medium",
+   "raw": "31",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-15",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "medium",
+   "raw": "D",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-16",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "medium",
+   "raw": "B",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-17",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "medium",
+   "raw": "223",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-18",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "medium",
+   "raw": "270",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-19",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "medium",
+   "raw": "10",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-medium-20",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "medium",
+   "raw": "10",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-1",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "hard",
+   "raw": "696",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-2",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "18",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-3",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "hard",
+   "raw": "2270",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-4",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "18",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-5",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "hard",
+   "raw": "3165",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-6",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "11",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-7",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "hard",
+   "raw": "627",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-8",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "hard",
+   "raw": "166",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-9",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "hard",
+   "raw": "3566",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-10",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "hard",
+   "raw": "4454",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-11",
+   "type": "table",
+   "kind": "col_total",
+   "difficulty": "hard",
+   "raw": "3669",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-12",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "hard",
+   "raw": "A",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-13",
+   "type": "table",
+   "kind": "count_above",
+   "difficulty": "hard",
+   "raw": "12",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-14",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "hard",
+   "raw": "-653",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-15",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "hard",
+   "raw": "1563",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-16",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "hard",
+   "raw": "-115",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-17",
+   "type": "table",
+   "kind": "row_sum",
+   "difficulty": "hard",
+   "raw": "1614",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-18",
+   "type": "table",
+   "kind": "col_max_row",
+   "difficulty": "hard",
+   "raw": "C",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-19",
+   "type": "table",
+   "kind": "cell_diff",
+   "difficulty": "hard",
+   "raw": "451",
+   "result": "correct"
+  },
+  {
+   "task_id": "table-hard-20",
+   "type": "table",
+   "kind": "lookup",
+   "difficulty": "hard",
+   "raw": "554",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-1",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "4:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-3",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "5:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-4",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "7:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-6",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "4:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-7",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "10:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-8",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "10:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-10",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "2:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-11",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "2:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-13",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "1:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-14",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "8:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-16",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "6:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-17",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "3:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-19",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "12:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-20",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "9:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-27",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "7:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-28",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "11:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-37",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "11:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-40",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "1:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-45",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "3:00",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-easy-48",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "easy",
+   "raw": "9:30",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-1",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "4:10",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-2",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "4:45",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-3",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "5:15",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-4",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "5:20",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-7",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "10:45",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-8",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "10:25",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-9",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "10:50",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-10",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "2:50",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-11",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "9:45",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-12",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "6:45",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-13",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "1:25",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-14",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "8:20",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-16",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "6:10",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-17",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "3:20",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-18",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "1:20",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-19",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "12:40",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-20",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "9:05",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-21",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "6:05",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-22",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "2:55",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-medium-23",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "medium",
+   "raw": "12:45",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-1",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "4:54",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-2",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "4:37",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-3",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "5:13",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-4",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "5:18",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-5",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "7:58",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-7",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "9:04",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-8",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "10:20",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-9",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "10:40",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-10",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "2:42",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-11",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "9:39",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-12",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "6:42",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-13",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "1:50",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-14",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "8:18",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-15",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "4:03",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-16",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "6:54",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-17",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "3:49",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-18",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "1:19",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-19",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "12:35",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-20",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "9:05",
+   "result": "correct"
+  },
+  {
+   "task_id": "clock-hard-21",
+   "type": "clock",
+   "kind": "read_time",
+   "difficulty": "hard",
+   "raw": "6:56",
+   "result": "correct"
+  }
+ ]
+}

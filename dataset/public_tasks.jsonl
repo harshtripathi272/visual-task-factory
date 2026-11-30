@@ -1,0 +1,360 @@
+{"task_id": "bar-easy-1", "image": "images/bar-easy-1.png", "question": "Name the tallest bar by its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-2", "image": "images/bar-easy-2.png", "question": "What is the value of the green bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-3", "image": "images/bar-easy-3.png", "question": "Which bar is the tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-4", "image": "images/bar-easy-4.png", "question": "Which bar is the third tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-5", "image": "images/bar-easy-5.png", "question": "What is the combined value of bars C and D? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-6", "image": "images/bar-easy-6.png", "question": "Which bar is the shortest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-7", "image": "images/bar-easy-7.png", "question": "How many bars are above 50? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-8", "image": "images/bar-easy-8.png", "question": "Which bar is the second tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-9", "image": "images/bar-easy-9.png", "question": "Which bar is the tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-10", "image": "images/bar-easy-10.png", "question": "Count the bars whose value is greater than 50. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-11", "image": "images/bar-easy-11.png", "question": "What is the combined value of bars B and A? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-12", "image": "images/bar-easy-12.png", "question": "Estimate the value of bar D using the y-axis. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-13", "image": "images/bar-easy-13.png", "question": "Name the tallest bar by its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-14", "image": "images/bar-easy-14.png", "question": "What is the value of the blue bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-15", "image": "images/bar-easy-15.png", "question": "Which bar is the third tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-16", "image": "images/bar-easy-16.png", "question": "What is the combined value of bars D and A? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-17", "image": "images/bar-easy-17.png", "question": "What is the combined value of bars A and D? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-18", "image": "images/bar-easy-18.png", "question": "Which bar is the third tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-easy-19", "image": "images/bar-easy-19.png", "question": "Count the bars whose value is greater than 50. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-easy-20", "image": "images/bar-easy-20.png", "question": "What is the combined value of bars B and A? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-1", "image": "images/bar-medium-1.png", "question": "What is the combined value of bars B and C? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-2", "image": "images/bar-medium-2.png", "question": "What is the value of the teal bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-3", "image": "images/bar-medium-3.png", "question": "Which bar is the shortest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-4", "image": "images/bar-medium-4.png", "question": "What is the value of the green bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-5", "image": "images/bar-medium-5.png", "question": "By how much is bar A higher than bar C? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-medium-6", "image": "images/bar-medium-6.png", "question": "What does bar F reach on the y-axis? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-7", "image": "images/bar-medium-7.png", "question": "What is the value of the pink bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-8", "image": "images/bar-medium-8.png", "question": "Estimate the value of bar C using the y-axis. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-9", "image": "images/bar-medium-9.png", "question": "By how much is bar E higher than bar B? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-medium-10", "image": "images/bar-medium-10.png", "question": "Which bar is the tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-11", "image": "images/bar-medium-11.png", "question": "Which bar is the third tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-12", "image": "images/bar-medium-12.png", "question": "What is the value of the yellow bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-13", "image": "images/bar-medium-13.png", "question": "Count the bars whose value is greater than 50. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-14", "image": "images/bar-medium-14.png", "question": "What is the value of the blue bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-15", "image": "images/bar-medium-15.png", "question": "Name the tallest bar by its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-16", "image": "images/bar-medium-16.png", "question": "By how much is bar D higher than bar C? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-medium-17", "image": "images/bar-medium-17.png", "question": "Which bar is the tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-18", "image": "images/bar-medium-18.png", "question": "Which bar is the second tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-medium-19", "image": "images/bar-medium-19.png", "question": "What is the value of the blue bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-medium-20", "image": "images/bar-medium-20.png", "question": "What is the value of the teal bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-1", "image": "images/bar-hard-1.png", "question": "What is the combined value of bars H and A? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-2", "image": "images/bar-hard-2.png", "question": "Estimate the value of bar G using the y-axis. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-3", "image": "images/bar-hard-3.png", "question": "What is the value of the pink bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-4", "image": "images/bar-hard-4.png", "question": "What does bar C reach on the y-axis? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-5", "image": "images/bar-hard-5.png", "question": "What does bar B reach on the y-axis? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-6", "image": "images/bar-hard-6.png", "question": "Name the shortest bar by its letter.", "answer_type": "label"}
+{"task_id": "bar-hard-7", "image": "images/bar-hard-7.png", "question": "How many bars are above 50? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-8", "image": "images/bar-hard-8.png", "question": "What is the value of the orange bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-9", "image": "images/bar-hard-9.png", "question": "Which bar is the shortest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-hard-10", "image": "images/bar-hard-10.png", "question": "Which bar is the second tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-hard-11", "image": "images/bar-hard-11.png", "question": "By how much is bar A higher than bar B? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-hard-12", "image": "images/bar-hard-12.png", "question": "What is the value of the yellow bar? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-13", "image": "images/bar-hard-13.png", "question": "How many bars are above 50? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-14", "image": "images/bar-hard-14.png", "question": "How many bars are above 50? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-15", "image": "images/bar-hard-15.png", "question": "What is the combined value of bars C and H? Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-16", "image": "images/bar-hard-16.png", "question": "By how much is bar F higher than bar C? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-hard-17", "image": "images/bar-hard-17.png", "question": "By how much is bar G higher than bar C? Answer with a number (negative if lower).", "answer_type": "int"}
+{"task_id": "bar-hard-18", "image": "images/bar-hard-18.png", "question": "Estimate the value of bar B using the y-axis. Answer with a number.", "answer_type": "int"}
+{"task_id": "bar-hard-19", "image": "images/bar-hard-19.png", "question": "Which bar is the third tallest? Answer with its letter.", "answer_type": "label"}
+{"task_id": "bar-hard-20", "image": "images/bar-hard-20.png", "question": "What is the combined value of bars F and C? Answer with a number.", "answer_type": "int"}
+{"task_id": "pie-easy-1", "image": "images/pie-easy-1.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-2", "image": "images/pie-easy-2.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-3", "image": "images/pie-easy-3.png", "question": "Is the teal slice larger than the purple slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-4", "image": "images/pie-easy-4.png", "question": "Do the green and pink slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-5", "image": "images/pie-easy-5.png", "question": "Do the pink and yellow slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-6", "image": "images/pie-easy-6.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-7", "image": "images/pie-easy-7.png", "question": "Which is larger, the teal slice or the purple slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-8", "image": "images/pie-easy-8.png", "question": "Is the orange slice larger than the teal slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-9", "image": "images/pie-easy-9.png", "question": "Is the orange slice larger than the purple slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-10", "image": "images/pie-easy-10.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-11", "image": "images/pie-easy-11.png", "question": "Which is larger, the red slice or the yellow slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-12", "image": "images/pie-easy-12.png", "question": "Do the purple and pink slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-easy-13", "image": "images/pie-easy-13.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-14", "image": "images/pie-easy-14.png", "question": "Which is larger, the red slice or the green slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-15", "image": "images/pie-easy-15.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-16", "image": "images/pie-easy-16.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-17", "image": "images/pie-easy-17.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-18", "image": "images/pie-easy-18.png", "question": "Which slice takes up the most of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-19", "image": "images/pie-easy-19.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-easy-20", "image": "images/pie-easy-20.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-1", "image": "images/pie-medium-1.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-2", "image": "images/pie-medium-2.png", "question": "Which is larger, the green slice or the red slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-3", "image": "images/pie-medium-3.png", "question": "Which is larger, the purple slice or the orange slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-4", "image": "images/pie-medium-4.png", "question": "Which is larger, the red slice or the yellow slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-5", "image": "images/pie-medium-5.png", "question": "Is the teal slice larger than the purple slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-6", "image": "images/pie-medium-6.png", "question": "Which is larger, the red slice or the teal slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-7", "image": "images/pie-medium-7.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-8", "image": "images/pie-medium-8.png", "question": "Do the red and purple slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-9", "image": "images/pie-medium-9.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-10", "image": "images/pie-medium-10.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-11", "image": "images/pie-medium-11.png", "question": "Is the purple slice larger than the blue slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-12", "image": "images/pie-medium-12.png", "question": "Is the red slice larger than the green slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-13", "image": "images/pie-medium-13.png", "question": "Is the pink slice larger than the purple slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-14", "image": "images/pie-medium-14.png", "question": "Is the purple slice larger than the pink slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-15", "image": "images/pie-medium-15.png", "question": "Is the teal slice larger than the purple slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-16", "image": "images/pie-medium-16.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-17", "image": "images/pie-medium-17.png", "question": "Is the blue slice larger than the red slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-medium-18", "image": "images/pie-medium-18.png", "question": "Which slice takes up the most of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-19", "image": "images/pie-medium-19.png", "question": "Which color is the largest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-medium-20", "image": "images/pie-medium-20.png", "question": "Do the green and teal slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-hard-1", "image": "images/pie-hard-1.png", "question": "Which color is the largest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-2", "image": "images/pie-hard-2.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-3", "image": "images/pie-hard-3.png", "question": "Is the red slice larger than the blue slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-hard-4", "image": "images/pie-hard-4.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-5", "image": "images/pie-hard-5.png", "question": "Which is larger, the purple slice or the blue slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-6", "image": "images/pie-hard-6.png", "question": "Which slice takes up the most of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-7", "image": "images/pie-hard-7.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-8", "image": "images/pie-hard-8.png", "question": "Do the blue and red slices together cover more than half of the pie? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-hard-9", "image": "images/pie-hard-9.png", "question": "Is the pink slice larger than the orange slice? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "pie-hard-10", "image": "images/pie-hard-10.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-11", "image": "images/pie-hard-11.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-12", "image": "images/pie-hard-12.png", "question": "Which color is the largest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-13", "image": "images/pie-hard-13.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-14", "image": "images/pie-hard-14.png", "question": "Which is larger, the green slice or the blue slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-15", "image": "images/pie-hard-15.png", "question": "Which slice takes up the most of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-16", "image": "images/pie-hard-16.png", "question": "Which is larger, the purple slice or the teal slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-17", "image": "images/pie-hard-17.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-18", "image": "images/pie-hard-18.png", "question": "Which color is the smallest slice of the pie? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-19", "image": "images/pie-hard-19.png", "question": "Which is larger, the teal slice or the red slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "pie-hard-20", "image": "images/pie-hard-20.png", "question": "Which color is the second largest slice? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-easy-1", "image": "images/counting-easy-1.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-easy-2", "image": "images/counting-easy-2.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-easy-3", "image": "images/counting-easy-3.png", "question": "Count all the green shapes. Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-4", "image": "images/counting-easy-4.png", "question": "How many triangles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-5", "image": "images/counting-easy-5.png", "question": "How many circles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-6", "image": "images/counting-easy-6.png", "question": "How many shapes are not circles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-8", "image": "images/counting-easy-8.png", "question": "How many purple triangles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-9", "image": "images/counting-easy-9.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-easy-10", "image": "images/counting-easy-10.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-11", "image": "images/counting-easy-11.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-12", "image": "images/counting-easy-12.png", "question": "How many shapes are not squares? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-13", "image": "images/counting-easy-13.png", "question": "How many blue shapes are there? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-14", "image": "images/counting-easy-14.png", "question": "How many orange triangles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-15", "image": "images/counting-easy-15.png", "question": "Count all the blue shapes. Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-16", "image": "images/counting-easy-16.png", "question": "How many purple shapes are there? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-17", "image": "images/counting-easy-17.png", "question": "How many shapes are not squares? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-18", "image": "images/counting-easy-18.png", "question": "How many green shapes are there? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-19", "image": "images/counting-easy-19.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-20", "image": "images/counting-easy-20.png", "question": "How many shapes are not circles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-easy-21", "image": "images/counting-easy-21.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-1", "image": "images/counting-medium-1.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-2", "image": "images/counting-medium-2.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-3", "image": "images/counting-medium-3.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-4", "image": "images/counting-medium-4.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-5", "image": "images/counting-medium-5.png", "question": "How many circles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-6", "image": "images/counting-medium-6.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-7", "image": "images/counting-medium-7.png", "question": "How many purple triangles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-8", "image": "images/counting-medium-8.png", "question": "How many yellow circles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-9", "image": "images/counting-medium-9.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-medium-10", "image": "images/counting-medium-10.png", "question": "How many yellow circles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-11", "image": "images/counting-medium-11.png", "question": "Count all the blue shapes. Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-12", "image": "images/counting-medium-12.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-medium-13", "image": "images/counting-medium-13.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-medium-14", "image": "images/counting-medium-14.png", "question": "How many green circles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-15", "image": "images/counting-medium-15.png", "question": "Count all the red shapes. Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-16", "image": "images/counting-medium-16.png", "question": "How many purple squares are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-17", "image": "images/counting-medium-17.png", "question": "How many blue circles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-18", "image": "images/counting-medium-18.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-19", "image": "images/counting-medium-19.png", "question": "How many triangles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-medium-20", "image": "images/counting-medium-20.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-hard-1", "image": "images/counting-hard-1.png", "question": "How many yellow shapes are there? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-2", "image": "images/counting-hard-2.png", "question": "How many shapes are not squares? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-3", "image": "images/counting-hard-3.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-hard-4", "image": "images/counting-hard-4.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-5", "image": "images/counting-hard-5.png", "question": "How many shapes are not circles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-6", "image": "images/counting-hard-6.png", "question": "How many yellow squares are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-7", "image": "images/counting-hard-7.png", "question": "Count all the purple shapes. Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-8", "image": "images/counting-hard-8.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-9", "image": "images/counting-hard-9.png", "question": "How many circles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-10", "image": "images/counting-hard-10.png", "question": "How many purple squares are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-11", "image": "images/counting-hard-11.png", "question": "How many shapes are not triangles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-12", "image": "images/counting-hard-12.png", "question": "How many squares are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-13", "image": "images/counting-hard-13.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-hard-14", "image": "images/counting-hard-14.png", "question": "How many blue triangles are in the image? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-15", "image": "images/counting-hard-15.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-hard-16", "image": "images/counting-hard-16.png", "question": "How many shapes are not circles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-17", "image": "images/counting-hard-17.png", "question": "Which color appears on the most shapes? Answer with the color name.", "answer_type": "label"}
+{"task_id": "counting-hard-18", "image": "images/counting-hard-18.png", "question": "How many yellow shapes are there? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-19", "image": "images/counting-hard-19.png", "question": "How many shapes are not circles? Answer with a number.", "answer_type": "int"}
+{"task_id": "counting-hard-20", "image": "images/counting-hard-20.png", "question": "How many circles are there, of any color? Answer with a number.", "answer_type": "int"}
+{"task_id": "spatial-easy-1", "image": "images/spatial-easy-1.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-2", "image": "images/spatial-easy-2.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-3", "image": "images/spatial-easy-3.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-5", "image": "images/spatial-easy-5.png", "question": "Is the teal shape below the yellow shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-easy-6", "image": "images/spatial-easy-6.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-7", "image": "images/spatial-easy-7.png", "question": "What color is the shape closest to the center of the image? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-8", "image": "images/spatial-easy-8.png", "question": "Which shape is nearest to the red shape? Answer with its color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-9", "image": "images/spatial-easy-9.png", "question": "Is the purple shape right of the red shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-easy-10", "image": "images/spatial-easy-10.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-11", "image": "images/spatial-easy-11.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-12", "image": "images/spatial-easy-12.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-13", "image": "images/spatial-easy-13.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-14", "image": "images/spatial-easy-14.png", "question": "Is the red shape above the yellow shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-easy-15", "image": "images/spatial-easy-15.png", "question": "Is the orange shape below the yellow shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-easy-16", "image": "images/spatial-easy-16.png", "question": "Is the orange shape above the pink shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-easy-17", "image": "images/spatial-easy-17.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-18", "image": "images/spatial-easy-18.png", "question": "What color is the shape closest to the center of the image? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-19", "image": "images/spatial-easy-19.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-20", "image": "images/spatial-easy-20.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-easy-21", "image": "images/spatial-easy-21.png", "question": "Is the red shape right of the purple shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-medium-1", "image": "images/spatial-medium-1.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-2", "image": "images/spatial-medium-2.png", "question": "Is the blue shape right of the green shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-medium-3", "image": "images/spatial-medium-3.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-4", "image": "images/spatial-medium-4.png", "question": "Which shape is nearest to the blue shape? Answer with its color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-5", "image": "images/spatial-medium-5.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-6", "image": "images/spatial-medium-6.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-7", "image": "images/spatial-medium-7.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-8", "image": "images/spatial-medium-8.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-9", "image": "images/spatial-medium-9.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-10", "image": "images/spatial-medium-10.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-11", "image": "images/spatial-medium-11.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-12", "image": "images/spatial-medium-12.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-13", "image": "images/spatial-medium-13.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-14", "image": "images/spatial-medium-14.png", "question": "What color is the shape closest to the center of the image? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-15", "image": "images/spatial-medium-15.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-16", "image": "images/spatial-medium-16.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-17", "image": "images/spatial-medium-17.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-18", "image": "images/spatial-medium-18.png", "question": "Is the teal shape right of the yellow shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-medium-19", "image": "images/spatial-medium-19.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-medium-20", "image": "images/spatial-medium-20.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-1", "image": "images/spatial-hard-1.png", "question": "Is the teal shape above the blue shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-hard-3", "image": "images/spatial-hard-3.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-4", "image": "images/spatial-hard-4.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-6", "image": "images/spatial-hard-6.png", "question": "What color is the shape closest to the center of the image? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-8", "image": "images/spatial-hard-8.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-9", "image": "images/spatial-hard-9.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-10", "image": "images/spatial-hard-10.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-11", "image": "images/spatial-hard-11.png", "question": "Is the teal shape above the purple shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-hard-12", "image": "images/spatial-hard-12.png", "question": "What color is the rightmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-13", "image": "images/spatial-hard-13.png", "question": "What color is the bottommost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-14", "image": "images/spatial-hard-14.png", "question": "What color is the shape closest to the center of the image? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-15", "image": "images/spatial-hard-15.png", "question": "Which shape is nearest to the red shape? Answer with its color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-16", "image": "images/spatial-hard-16.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-17", "image": "images/spatial-hard-17.png", "question": "What color is the leftmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-18", "image": "images/spatial-hard-18.png", "question": "Which shape is nearest to the blue shape? Answer with its color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-21", "image": "images/spatial-hard-21.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-22", "image": "images/spatial-hard-22.png", "question": "Is the teal shape above the green shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "spatial-hard-23", "image": "images/spatial-hard-23.png", "question": "Which shape is nearest to the purple shape? Answer with its color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-24", "image": "images/spatial-hard-24.png", "question": "What color is the topmost shape? Answer with the color name.", "answer_type": "label"}
+{"task_id": "spatial-hard-25", "image": "images/spatial-hard-25.png", "question": "Is the purple shape above the teal shape? Answer yes or no.", "answer_type": "bool"}
+{"task_id": "table-easy-1", "image": "images/table-easy-1.png", "question": "Read the table cell at row B and column Q3. Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-2", "image": "images/table-easy-2.png", "question": "What is the cell at B/Q2 minus the cell at C/Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-3", "image": "images/table-easy-3.png", "question": "What is the total of column Q1? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-4", "image": "images/table-easy-4.png", "question": "What is the sum of all numbers in row C? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-5", "image": "images/table-easy-5.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-6", "image": "images/table-easy-6.png", "question": "What number is in row D, column Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-7", "image": "images/table-easy-7.png", "question": "What is the cell at A/Q1 minus the cell at D/Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-8", "image": "images/table-easy-8.png", "question": "Read the table cell at row C and column Q3. Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-9", "image": "images/table-easy-9.png", "question": "What number is in row D, column Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-10", "image": "images/table-easy-10.png", "question": "What is the cell at C/Q2 minus the cell at B/Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-11", "image": "images/table-easy-11.png", "question": "What number is in row C, column Q1? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-12", "image": "images/table-easy-12.png", "question": "Read the table cell at row C and column Q2. Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-13", "image": "images/table-easy-13.png", "question": "In column Q3, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-easy-14", "image": "images/table-easy-14.png", "question": "Read the table cell at row B and column Q3. Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-15", "image": "images/table-easy-15.png", "question": "In column Q1, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-easy-16", "image": "images/table-easy-16.png", "question": "What number is in row C, column Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-17", "image": "images/table-easy-17.png", "question": "In column Q3, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-easy-18", "image": "images/table-easy-18.png", "question": "What is the sum of all numbers in row A? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-19", "image": "images/table-easy-19.png", "question": "What is the sum of all numbers in row B? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-easy-20", "image": "images/table-easy-20.png", "question": "In column Q1, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-1", "image": "images/table-medium-1.png", "question": "What is the total of column Q1? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-2", "image": "images/table-medium-2.png", "question": "What is the cell at A/Q3 minus the cell at E/Q4? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-3", "image": "images/table-medium-3.png", "question": "What number is in row D, column Q1? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-4", "image": "images/table-medium-4.png", "question": "What is the total of column Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-5", "image": "images/table-medium-5.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-6", "image": "images/table-medium-6.png", "question": "What is the total of column Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-7", "image": "images/table-medium-7.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-8", "image": "images/table-medium-8.png", "question": "In column Q3, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-9", "image": "images/table-medium-9.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-10", "image": "images/table-medium-10.png", "question": "In column Q2, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-11", "image": "images/table-medium-11.png", "question": "In column Q1, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-12", "image": "images/table-medium-12.png", "question": "What is the sum of all numbers in row C? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-13", "image": "images/table-medium-13.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-14", "image": "images/table-medium-14.png", "question": "What number is in row D, column Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-15", "image": "images/table-medium-15.png", "question": "In column Q2, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-16", "image": "images/table-medium-16.png", "question": "In column Q4, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-medium-17", "image": "images/table-medium-17.png", "question": "What is the sum of all numbers in row C? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-18", "image": "images/table-medium-18.png", "question": "What is the sum of all numbers in row E? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-19", "image": "images/table-medium-19.png", "question": "What is the cell at E/Q2 minus the cell at E/Q1? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-medium-20", "image": "images/table-medium-20.png", "question": "How many numbers in the whole table are greater than 54? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-1", "image": "images/table-hard-1.png", "question": "What number is in row E, column Q5? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-2", "image": "images/table-hard-2.png", "question": "How many numbers in the whole table are greater than 549? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-3", "image": "images/table-hard-3.png", "question": "What is the sum of all numbers in row E? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-4", "image": "images/table-hard-4.png", "question": "How many numbers in the whole table are greater than 549? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-5", "image": "images/table-hard-5.png", "question": "What is the total of column Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-6", "image": "images/table-hard-6.png", "question": "How many numbers in the whole table are greater than 549? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-7", "image": "images/table-hard-7.png", "question": "Read the table cell at row C and column Q5. Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-8", "image": "images/table-hard-8.png", "question": "What is the cell at B/Q4 minus the cell at B/Q5? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-9", "image": "images/table-hard-9.png", "question": "What is the sum of all numbers in row F? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-10", "image": "images/table-hard-10.png", "question": "What is the total of column Q5? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-11", "image": "images/table-hard-11.png", "question": "What is the total of column Q4? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-12", "image": "images/table-hard-12.png", "question": "In column Q4, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-hard-13", "image": "images/table-hard-13.png", "question": "How many numbers in the whole table are greater than 549? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-14", "image": "images/table-hard-14.png", "question": "What is the cell at C/Q1 minus the cell at C/Q4? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-15", "image": "images/table-hard-15.png", "question": "What is the sum of all numbers in row A? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-16", "image": "images/table-hard-16.png", "question": "What is the cell at F/Q4 minus the cell at D/Q3? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-17", "image": "images/table-hard-17.png", "question": "What is the sum of all numbers in row B? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-18", "image": "images/table-hard-18.png", "question": "In column Q2, which row has the largest number? Answer with its letter.", "answer_type": "label"}
+{"task_id": "table-hard-19", "image": "images/table-hard-19.png", "question": "What is the cell at A/Q3 minus the cell at E/Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "table-hard-20", "image": "images/table-hard-20.png", "question": "What number is in row F, column Q2? Answer with a number.", "answer_type": "int"}
+{"task_id": "clock-easy-1", "image": "images/clock-easy-1.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-3", "image": "images/clock-easy-3.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-4", "image": "images/clock-easy-4.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-6", "image": "images/clock-easy-6.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-7", "image": "images/clock-easy-7.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-8", "image": "images/clock-easy-8.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-10", "image": "images/clock-easy-10.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-11", "image": "images/clock-easy-11.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-13", "image": "images/clock-easy-13.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-14", "image": "images/clock-easy-14.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-16", "image": "images/clock-easy-16.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-17", "image": "images/clock-easy-17.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-19", "image": "images/clock-easy-19.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-20", "image": "images/clock-easy-20.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-27", "image": "images/clock-easy-27.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-28", "image": "images/clock-easy-28.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-37", "image": "images/clock-easy-37.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-easy-40", "image": "images/clock-easy-40.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-45", "image": "images/clock-easy-45.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-easy-48", "image": "images/clock-easy-48.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-1", "image": "images/clock-medium-1.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-2", "image": "images/clock-medium-2.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-3", "image": "images/clock-medium-3.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-4", "image": "images/clock-medium-4.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-7", "image": "images/clock-medium-7.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-8", "image": "images/clock-medium-8.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-9", "image": "images/clock-medium-9.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-10", "image": "images/clock-medium-10.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-11", "image": "images/clock-medium-11.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-12", "image": "images/clock-medium-12.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-13", "image": "images/clock-medium-13.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-14", "image": "images/clock-medium-14.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-16", "image": "images/clock-medium-16.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-17", "image": "images/clock-medium-17.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-18", "image": "images/clock-medium-18.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-19", "image": "images/clock-medium-19.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-20", "image": "images/clock-medium-20.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-21", "image": "images/clock-medium-21.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-medium-22", "image": "images/clock-medium-22.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-medium-23", "image": "images/clock-medium-23.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-1", "image": "images/clock-hard-1.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-2", "image": "images/clock-hard-2.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-3", "image": "images/clock-hard-3.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-4", "image": "images/clock-hard-4.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-5", "image": "images/clock-hard-5.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-7", "image": "images/clock-hard-7.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-8", "image": "images/clock-hard-8.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-9", "image": "images/clock-hard-9.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-10", "image": "images/clock-hard-10.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-11", "image": "images/clock-hard-11.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-12", "image": "images/clock-hard-12.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-13", "image": "images/clock-hard-13.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-14", "image": "images/clock-hard-14.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-15", "image": "images/clock-hard-15.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-16", "image": "images/clock-hard-16.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-17", "image": "images/clock-hard-17.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-18", "image": "images/clock-hard-18.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}
+{"task_id": "clock-hard-19", "image": "images/clock-hard-19.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-20", "image": "images/clock-hard-20.png", "question": "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "answer_type": "time"}
+{"task_id": "clock-hard-21", "image": "images/clock-hard-21.png", "question": "What time does the clock show? Answer as H:MM.", "answer_type": "time"}

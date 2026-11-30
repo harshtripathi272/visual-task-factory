@@ -1,0 +1,14 @@
+{
+  "n_tasks": 360,
+  "rejected": {
+    "counting/easy/verifier": 1,
+    "spatial/easy/generation": 1,
+    "spatial/hard/generation": 5,
+    "clock/easy/duplicate": 28,
+    "clock/medium/duplicate": 3,
+    "clock/hard/duplicate": 1
+  },
+  "unique_questions": 145,
+  "unique_specs": 359,
+  "unique_images": 360
+}

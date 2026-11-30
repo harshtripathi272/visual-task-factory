@@ -1,0 +1,83 @@
+{
+  "bar_chart": {
+    "tasks": 90,
+    "bit_identical_on_regen": "90/90",
+    "question_kinds": {
+      "tallest": 11,
+      "value_by_color": 14,
+      "kth": 15,
+      "sum": 11,
+      "shortest": 7,
+      "count_above": 8,
+      "value": 14,
+      "difference": 10
+    },
+    "unique_questions": 43,
+    "unique_images": 90
+  },
+  "pie_chart": {
+    "tasks": 90,
+    "bit_identical_on_regen": "90/90",
+    "question_kinds": {
+      "smallest": 20,
+      "second_largest": 16,
+      "compare": 16,
+      "combined_half": 9,
+      "larger_of": 14,
+      "largest": 15
+    },
+    "unique_questions": 38,
+    "unique_images": 90
+  },
+  "counting": {
+    "tasks": 90,
+    "bit_identical_on_regen": "90/90",
+    "question_kinds": {
+      "most_common_color": 16,
+      "count_color": 16,
+      "count_shape": 20,
+      "count_not_shape": 22,
+      "count_color_shape": 16
+    },
+    "unique_questions": 27,
+    "unique_images": 90
+  },
+  "spatial": {
+    "tasks": 82,
+    "bit_identical_on_regen": "82/82",
+    "question_kinds": {
+      "leftmost": 16,
+      "rightmost": 20,
+      "relation": 14,
+      "topmost": 9,
+      "closest_center": 6,
+      "nearest_to": 7,
+      "bottommost": 10
+    },
+    "unique_questions": 23,
+    "unique_images": 82
+  },
+  "table": {
+    "tasks": 89,
+    "bit_identical_on_regen": "89/89",
+    "question_kinds": {
+      "lookup": 16,
+      "cell_diff": 13,
+      "col_total": 11,
+      "row_sum": 15,
+      "count_above": 19,
+      "col_max_row": 15
+    },
+    "unique_questions": 42,
+    "unique_images": 89
+  },
+  "clock": {
+    "tasks": 90,
+    "bit_identical_on_regen": "90/90",
+    "question_kinds": {
+      "read_time": 90
+    },
+    "unique_questions": 2,
+    "unique_images": 67
+  }
+}
