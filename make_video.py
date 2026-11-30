@@ -72,12 +72,11 @@ card("The problem", ["Multimodal benchmarks are hand-built, small, and leak into
                      "We generate them on demand instead -",
                      "and prove every answer with a second, independent measurement of the image."], 5)
 
-out = wrap(run("python -m vtf.factory --out /tmp/vtf_demo_ds --per-cell 2 && echo BUILD_OK"))
+m_lines = wrap(json.dumps(manifest, indent=1))[:14]
 terminal("1. Generate: seeded pipeline renders tasks with ground truth",
          ["$ pip install pillow numpy",
-          "$ python -m vtf.factory --out dataset --per-cell 20"] +
-         ["!360 tasks: 6 families x 3 difficulty levels, %d unique question strings" % manifest.get("unique_questions", 159)] +
-         out[:10], 7)
+          "$ python -m vtf.factory --out dataset --per-cell 20",
+          "$ cat dataset/manifest.json"] + m_lines, 7)
 
 img = Image.new("RGB", (W, H), BG)
 d = ImageDraw.Draw(img)
