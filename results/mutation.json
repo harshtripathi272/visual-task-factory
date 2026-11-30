@@ -1,0 +1,83 @@
+{
+ "answer_corruption": {
+  "killed": 265,
+  "total": 265,
+  "kill_rate": 1.0,
+  "by_type": {
+   "bar_chart": {
+    "killed": 45,
+    "total": 45
+   },
+   "pie_chart": {
+    "killed": 45,
+    "total": 45
+   },
+   "counting": {
+    "killed": 44,
+    "total": 44
+   },
+   "spatial": {
+    "killed": 41,
+    "total": 41
+   },
+   "table": {
+    "killed": 45,
+    "total": 45
+   },
+   "clock": {
+    "killed": 45,
+    "total": 45
+   }
+  }
+ },
+ "image_swap": {
+  "killed": 195,
+  "total": 199,
+  "kill_rate": 0.9799,
+  "by_type": {
+   "bar_chart": {
+    "killed": 14,
+    "total": 15
+   },
+   "pie_chart": {
+    "killed": 15,
+    "total": 17
+   },
+   "counting": {
+    "killed": 22,
+    "total": 23
+   },
+   "spatial": {
+    "killed": 9,
+    "total": 9
+   },
+   "table": {
+    "killed": 15,
+    "total": 15
+   },
+   "clock": {
+    "killed": 120,
+    "total": 120
+   }
+  }
+ },
+ "constant_output_scoring": {
+  "yes": {
+   "overall": 0.092,
+   "n": 120,
+   "killed": true
+  },
+  "0": {
+   "overall": 0.0,
+   "n": 120,
+   "killed": true
+  },
+  "red": {
+   "overall": 0.083,
+   "n": 120,
+   "killed": true
+  }
+ },
+ "survivor_analysis": "Answer-corruption mutants are killed 100%. Image-swap survivors are not broken implementations passing: they are transplants where the question+answer happens to be genuinely consistent with the new image (the verifier's derived answer equals the transplanted one), or, for bar charts, within the documented +/-1 pixel-measurement slack applied to chart-derived integers (verify.py). Only same-kind transplants whose answers differ beyond tolerance are counted as mutants.",
+ "all_mutants_killed": false
+}

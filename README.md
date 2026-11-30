@@ -35,7 +35,7 @@ about 10 percent (chance level for the answer formats). **No real model has been
 
 ## Known limits
 - Rendering is synthetic and clean; no photos, no noise or distortion.
-- Question text repeats across images (about 145 unique strings over 360 images; clock has two phrasings), so variation is mostly in the images.
+- Question text repeats across images (see manifest.json for the current count), so variation is mostly in the images.
 - The easy clock has only about two dozen distinct faces, so duplicates are dropped and cells can come out under 20.
 - Chart value reading is verified to within about 1 unit, so numeric questions use a tolerance (stated per task).
 - `spatial/hard` rejects a few layouts at generation time because the separation rule can't be met.

@@ -27,10 +27,12 @@ class OpenAICompat:
         self.model = model
     def ask(self, task, image_path):
         b64 = base64.b64encode(open(image_path, "rb").read()).decode()
-        body = {"model": self.model, "temperature": 0, "max_tokens": 20, "messages": [{"role": "user", "content": [
+        max_tokens = int(os.environ.get("VTF_MAX_TOKENS", "1024"))  # reasoning models spend tokens before answering
+        body = {"model": self.model, "temperature": 0, "max_tokens": max_tokens, "messages": [{"role": "user", "content": [
             {"type": "text", "text": task["question"] + "\nReply with only the answer, no explanation."},
             {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{b64}"}}]}]}
         req = urllib.request.Request(self.url, json.dumps(body).encode(),
                                      {"Content-Type": "application/json", "Authorization": f"Bearer {self.key}"})
         with urllib.request.urlopen(req, timeout=120) as r:
-            return json.load(r)["choices"][0]["message"]["content"]
+            msg = json.load(r)["choices"][0]["message"]
+            return msg.get("content") or ""

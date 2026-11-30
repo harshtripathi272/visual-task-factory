@@ -58,7 +58,7 @@ def gen_bar(seed, difficulty):
     if kind == "kth":
         k = rng.choice([2, 3])
         order = sorted(range(n), key=lambda i: -vals[i])
-        q = f"Which bar is the {ORD[k]} tallest? Answer with its letter."
+        q = rng.choice([f"Which bar is the {ORD[k]} tallest? Answer with its letter.", f"Rank the bars by height. Which letter is number {k} from the top?"])
         return img, T(seed, difficulty, "bar_chart", kind, q, labels[order[k - 1]], "label", 0, spec, {"letter": True, "k": k})
     if kind == "value":
         i = rng.randrange(n)
@@ -67,15 +67,15 @@ def gen_bar(seed, difficulty):
         return img, T(seed, difficulty, "bar_chart", kind, q, str(vals[i]), "int", slack, spec, {"bar": labels[i]})
     if kind == "value_by_color":
         i = rng.randrange(n)
-        q = f"What is the value of the {colors[i]} bar? Answer with a number."
+        q = rng.choice([f"What is the value of the {colors[i]} bar? Answer with a number.", f"Read the height of the {colors[i]} bar off the y-axis. Answer with a number."])
         return img, T(seed, difficulty, "bar_chart", kind, q, str(vals[i]), "int", slack, spec, {"color": colors[i]})
     if kind == "difference":
         i, j = rng.sample(range(n), 2)
-        q = f"By how much is bar {labels[i]} higher than bar {labels[j]}? Answer with a number (negative if lower)."
+        q = rng.choice([f"By how much is bar {labels[i]} higher than bar {labels[j]}? Answer with a number (negative if lower).", f"Subtract the value of bar {labels[j]} from the value of bar {labels[i]}. Answer with a number."])
         return img, T(seed, difficulty, "bar_chart", kind, q, str(vals[i] - vals[j]), "int", 0 if show_values else 6, spec, {"a": labels[i], "b": labels[j]})
     if kind == "sum":
         i, j = rng.sample(range(n), 2)
-        q = f"What is the combined value of bars {labels[i]} and {labels[j]}? Answer with a number."
+        q = rng.choice([f"What is the combined value of bars {labels[i]} and {labels[j]}? Answer with a number.", f"Add bars {labels[i]} and {labels[j]}. What is the total? Answer with a number."])
         return img, T(seed, difficulty, "bar_chart", kind, q, str(vals[i] + vals[j]), "int", 0 if show_values else 8, spec, {"a": labels[i], "b": labels[j]})
     c = sum(v > 50 for v in vals)
     q = rng.choice(["How many bars are above 50? Answer with a number.", "Count the bars whose value is greater than 50. Answer with a number."])
@@ -113,12 +113,12 @@ def gen_pie(seed, difficulty):
         q, a, at, P = rng.choice(["Which color is the largest slice of the pie? Answer with the color name.",
                                   "Which slice takes up the most of the pie? Answer with the color name."]), colors[order[0]], "label", {}
     elif kind == "smallest":
-        q, a, at, P = "Which color is the smallest slice of the pie? Answer with the color name.", colors[order[-1]], "label", {}
+        q, a, at, P = rng.choice(["Which color is the smallest slice of the pie? Answer with the color name.", "Which slice covers the least area? Answer with the color name."]), colors[order[-1]], "label", {}
     elif kind == "second_largest":
         q, a, at, P = "Which color is the second largest slice? Answer with the color name.", colors[order[1]], "label", {}
     elif kind == "compare":
         i, j = rng.sample(range(n), 2)
-        q = f"Is the {colors[i]} slice larger than the {colors[j]} slice? Answer yes or no."
+        q = rng.choice([f"Is the {colors[i]} slice larger than the {colors[j]} slice? Answer yes or no.", f"Does the {colors[i]} slice take up more of the pie than the {colors[j]} slice? Answer yes or no."])
         a, at, P = ("yes" if vals[i] > vals[j] else "no"), "bool", {"a": colors[i], "b": colors[j]}
     elif kind == "larger_of":
         i, j = rng.sample(range(n), 2)
@@ -176,7 +176,7 @@ def gen_counting(seed, difficulty):
     spec = {"items": items}
     if kind == "count_color_shape":
         cnt = sum(1 for it in items if it["shape"] == t["shape"] and it["color"] == t["color"])
-        q = f"How many {t['color']} {t['shape']}s are in the image? Answer with a number."
+        q = rng.choice([f"How many {t['color']} {t['shape']}s are in the image? Answer with a number.", f"Count the {t['color']} {t['shape']}s. Answer with a number."])
         return img, T(seed, difficulty, "counting", kind, q, str(cnt), "int", 0, spec, {"color": t["color"], "shape": t["shape"]})
     if kind == "count_color":
         cnt = sum(1 for it in items if it["color"] == t["color"])
@@ -218,13 +218,13 @@ def gen_spatial(seed, difficulty):
            "topmost": (lambda i: i["y"], min), "bottommost": (lambda i: i["y"], max)}
     if kind in ext:
         key, fn = ext[kind]
-        q = f"What color is the {kind} shape? Answer with the color name."
+        q = rng.choice([f"What color is the {kind} shape? Answer with the color name.", f"Which color is the {kind} shape in the image? Answer with the color name."])
         return img, T(seed, difficulty, "spatial", kind, q, fn(items, key=key)["color"], "label", 0, spec, {})
     if kind == "relation":
         A, B = rng.sample(items, 2)
         rel = rng.choice(["left of", "right of", "above", "below"])
         truth = {"left of": A["x"] < B["x"], "right of": A["x"] > B["x"], "above": A["y"] < B["y"], "below": A["y"] > B["y"]}[rel]
-        q = f"Is the {A['color']} shape {rel} the {B['color']} shape? Answer yes or no."
+        q = rng.choice([f"Is the {A['color']} shape {rel} the {B['color']} shape? Answer yes or no.", f"Answer yes or no: the {A['color']} shape is {rel} the {B['color']} shape."])
         return img, T(seed, difficulty, "spatial", kind, q, "yes" if truth else "no", "bool", 0, spec, {"a": A["color"], "b": B["color"], "rel": rel})
     if kind == "closest_center":
         dist = sorted((math.hypot(i["x"] - W / 2, i["y"] - H / 2), i["color"]) for i in items)
@@ -273,10 +273,10 @@ def gen_table(seed, difficulty):
                         f"Read the table cell at row {rows[r]} and column {cols[c]}. Answer with a number."])
         return img, T(seed, difficulty, "table", kind, q, str(grid[r][c]), "int", 0, spec, {"row": rows[r], "col": cols[c]})
     if kind == "row_sum":
-        q = f"What is the sum of all numbers in row {rows[r]}? Answer with a number."
+        q = rng.choice([f"What is the sum of all numbers in row {rows[r]}? Answer with a number.", f"Add up row {rows[r]}. Answer with a number."])
         return img, T(seed, difficulty, "table", kind, q, str(sum(grid[r])), "int", 0, spec, {"row": rows[r]})
     if kind == "col_total":
-        q = f"What is the total of column {cols[c]}? Answer with a number."
+        q = rng.choice([f"What is the total of column {cols[c]}? Answer with a number.", f"Add up column {cols[c]}. Answer with a number."])
         return img, T(seed, difficulty, "table", kind, q, str(sum(grid[i][c] for i in range(nr))), "int", 0, spec, {"col": cols[c]})
     if kind == "col_max_row":
         colv = [grid[i][c] for i in range(nr)]
@@ -326,7 +326,7 @@ def gen_clock(seed, difficulty):
     hand(ma, 0.85 * CR, 4)
     dr.ellipse([CX - 6, CY - 6, CX + 6, CY + 6], fill=(0, 0, 0))
     hh = 12 if h == 0 else h
-    q = rng.choice(["What time does the clock show? Answer as H:MM.", "Read the analog clock. Answer as H:MM (12-hour, no AM/PM)."])
+    q = rng.choice(["What time does the clock show? Answer as H:MM.", "Read the analog clock. Answer as H:MM (12-hour, no AM/PM).", "The short hand is the hour hand, the long hand the minute hand. What time is it? Answer as H:MM.", "Tell the time shown on this clock face as H:MM."])
     return img, T(seed, difficulty, "clock", "read_time", q, f"{hh}:{m:02d}", "time", 0, {"h": hh, "m": m}, {})
 
 GENERATORS = {"bar_chart": gen_bar, "pie_chart": gen_pie, "counting": gen_counting, "spatial": gen_spatial,

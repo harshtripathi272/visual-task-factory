@@ -12,7 +12,7 @@
       "value": 14,
       "difference": 10
     },
-    "unique_questions": 43,
+    "unique_questions": 49,
     "unique_images": 90
   },
   "pie_chart": {
@@ -26,7 +26,7 @@
       "larger_of": 14,
       "largest": 15
     },
-    "unique_questions": 38,
+    "unique_questions": 40,
     "unique_images": 90
   },
   "counting": {
@@ -39,7 +39,7 @@
       "count_not_shape": 22,
       "count_color_shape": 16
     },
-    "unique_questions": 27,
+    "unique_questions": 29,
     "unique_images": 90
   },
   "spatial": {
@@ -54,7 +54,7 @@
       "nearest_to": 7,
       "bottommost": 10
     },
-    "unique_questions": 23,
+    "unique_questions": 27,
     "unique_images": 82
   },
   "table": {
@@ -68,7 +68,7 @@
       "count_above": 19,
       "col_max_row": 15
     },
-    "unique_questions": 42,
+    "unique_questions": 47,
     "unique_images": 89
   },
   "clock": {
@@ -77,7 +77,7 @@
     "question_kinds": {
       "read_time": 90
     },
-    "unique_questions": 2,
+    "unique_questions": 4,
     "unique_images": 67
   }
 }
