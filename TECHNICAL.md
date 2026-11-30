@@ -90,6 +90,32 @@ read; `counting/hard` shrinks shapes and adds distractor colors.
 - AI assistance (code drafting and review) was used during development and is declared
   here per the event's model-usage rule.
 
+## Model evaluation findings (real runs)
+
+Two NVIDIA NIM vision models were evaluated on a 180-task stratified sample (every 2nd task of the
+360-task dataset, 10 per type-difficulty cell), temperature 0, max_tokens 1024. Full per-task rows
+and summaries: `results/nvidia_nemotron-3.5-super-vl-120b-a12b.json`,
+`results/nvidia_nemotron-3-nano-omni-30b-a3b-reasoning.json`.
+
+| family | super-vl-120b | nano-omni-30b |
+|---|---|---|
+| table | 100% | 96.7% |
+| spatial | 90.0% | 93.3% |
+| pie_chart | 86.7% | 83.3% |
+| counting | 73.3% | 53.3% |
+| bar_chart | 70.0% | 70.0% |
+| clock | 23.3% | 30.0% |
+| **overall** | **73.9%** | **71.1%** |
+
+Difficulty gradient (both models): easy 87-90%, medium 73-75%, hard 50-60% - the parametric
+difficulty design produces measurable capability separation.
+
+Failure analysis: clock failures are dominated by empty responses (46-48 unparseable overall per
+model, concentrated in clocks): the reasoning models exhaust the token budget analysing the clock
+face and never emit an answer. Non-clock wrong answers concentrate in hard counting (distractor
+colors, small shapes) and unlabeled bar value reading. Strengths: table lookup/arithmetic and
+spatial relations are near-solved at this image quality.
+
 ## Known limits
 
 See `README.md` → Known limits. The honest headline: renders are clean and synthetic,

@@ -29,9 +29,22 @@ python -m vtf.evaluate --dataset dataset --model <vision-model-id>
 ```
 `dataset/public_tasks.jsonl` has no answers and is what a model sees; `tasks.jsonl` holds answers and specs.
 
-## Results so far
-Included results are **harness checks only**: `mock-oracle` scores 1.0 (the scoring path works) and `mock-random` scores
-about 10 percent (chance level for the answer formats). **No real model has been run yet.** Add real runs to `results/`.
+## Results
+Real runs on NVIDIA NIM (OpenAI-compatible endpoint), 180-task stratified sample (every 2nd task,
+10 per type-difficulty cell), temperature 0, exact files in `results/`:
+
+| model | overall | easy | medium | hard |
+|---|---|---|---|---|
+| nvidia/nemotron-3.5-super-vl-120b-a12b | 73.9% | 86.7% | 75.0% | 60.0% |
+| nvidia/nemotron-3-nano-omni-30b-a3b-reasoning | 71.1% | 90.0% | 73.3% | 50.0% |
+
+Findings (both models agree): analog clocks are the hardest family by far (23-30% accuracy - most
+failures are empty responses, the model spends its whole token budget reasoning about the clock face
+and never answers); tables are near-solved (97-100%); spatial relations are strong (90-93%); counting
+degrades sharply with difficulty for the smaller model (53% overall). The clean difficulty gradient
+(easy 87-90%, hard 50-60%) shows the parametric difficulty design measures what it should.
+
+Harness checks: `mock-oracle` scores 1.0, `mock-random` about 10 percent (chance level).
 
 ## Known limits
 - Rendering is synthetic and clean; no photos, no noise or distortion.
